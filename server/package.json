@@ -2,11 +2,11 @@
   "name": "family-tree-server",
   "version": "1.0.0",
   "license": "MIT",
-  "author": "Lon Ilesanmi",
+  "author": "Lon Ilesanmi <lonilesanmi@gmail.com>",
   "description": "Family Tree Server",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js"
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index.js"
   },
   "main": "index.js",
   "private": true,
